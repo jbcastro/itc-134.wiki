@@ -2,12 +2,12 @@ Welcome to the itc-134 wiki!
 
 [[File systems]]
 
-Processes
+[[Processes]]
 
-Permissions
+[[Permissions]]
 
-Network
+[[Network]]
 
-Resources
+[[Resources]]
 
-Abstractions
+[[Abstractions]]
