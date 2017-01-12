@@ -1,5 +1,5 @@
-
->>Windows
+```
+##Windows
 
 C:\ is the system file directory
 
@@ -14,9 +14,10 @@ C:\program files
 C:\program files(x86) 64 bit software
 
 \logs logs what is being executed 
+```
 
-![Linux File System](https://blackmoreops.com/wp-content/uploads/2015/02/Linux-file-system-hierarchy-Linux-file-structure-optimized.jpg)
 
+```
 >>Linux/Android
 
 / (root)
@@ -34,7 +35,8 @@ DDL uses code to translate
 /bin stands for binary
 
 /var/logs logs for everything that is running
-
+```
+![Linux File System](https://blackmoreops.com/wp-content/uploads/2015/02/Linux-file-system-hierarchy-Linux-file-structure-optimized.jpg)
 
 
 
