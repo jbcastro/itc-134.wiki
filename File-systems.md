@@ -15,6 +15,7 @@ C:\program files(x86) 64 bit software
 
 \logs logs what is being executed 
 
+![Linux File System](https://blackmoreops.com/wp-content/uploads/2015/02/Linux-file-system-hierarchy-Linux-file-structure-optimized.jpg)
 
 >>Linux/Android
 
