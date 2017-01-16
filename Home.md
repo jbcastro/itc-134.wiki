@@ -10,6 +10,5 @@ Welcome to the itc-134 wiki!
 
 [[Resources]]
 
-[[Abstractions]]
+[[Abstractions]] VM
 
-[[Virtual Machine]]
