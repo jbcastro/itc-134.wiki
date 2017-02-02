@@ -1,14 +1,18 @@
 # Title
 
-Authors
+## Authors
 
-Abstract 
+#### Abstract 
 
-Introduction
+### Introduction
 
-Research
+### Research
 
-Conclusion
+### Conclusion
 
-Bibliography 
+### Bibliography 
+
+
+Write white paper on github in the wiki.
+
 
