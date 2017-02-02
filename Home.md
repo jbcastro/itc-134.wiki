@@ -12,3 +12,5 @@ Welcome to the itc-134 wiki!
 
 [[Abstractions]] VM
 
+[[White Paper]]
+
