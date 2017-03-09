@@ -63,3 +63,11 @@ ctrl+c
 apt-get update
 
 apt install traceroute
+
+df -h
+
+Memory related problem = top
+
+who  == to see what's running, only works not in a container
+
+https://files.fosswire.com/2007/08/fwunixref.pdf
